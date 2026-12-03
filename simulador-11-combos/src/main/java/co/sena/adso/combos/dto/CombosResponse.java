@@ -1,4 +1,9 @@
 package co.sena.adso.combos.dto;
 
-public class CombosResponse {
+import java.math.BigDecimal;
+
+public record CombosResponse(
+        BigDecimal precioProductoA,
+        BigDecimal precioProductoB
+) {
 }

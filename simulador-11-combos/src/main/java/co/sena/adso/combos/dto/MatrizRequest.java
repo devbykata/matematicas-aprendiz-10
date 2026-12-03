@@ -1,4 +1,9 @@
 package co.sena.adso.combos.dto;
 
-public class MatrizRequest {
+import java.math.BigDecimal;
+import java.util.List;
+
+public record MatrizRequest(
+        List<List<BigDecimal>> matriz
+) {
 }

@@ -1,4 +1,7 @@
 package co.sena.adso.combos.dto;
 
-public class ErrorResponse {
+public record ErrorResponse(
+        String codigo,
+        String mensaje
+) {
 }
