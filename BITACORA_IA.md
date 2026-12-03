@@ -408,9 +408,67 @@ detectar errores en el funcionamiento del simulador.
 
 ## 6\. Integración con el compañero (fecha, dirección, resultado, problemas)
 
-Pendiente.
+
+
+Compañero proveedor: Sebastián Ramírez Cardozo.
+
+
+
+La integración con el servicio real de matrices
+
+está pendiente.
+
+
+
+Mientras tanto, se realizaron pruebas utilizando
+
+un proveedor temporal en el puerto 8090.
+
+
+
+Las pruebas permitieron comprobar la comunicación
+
+entre los servicios, el cálculo de precios,
+
+el manejo de errores y el tiempo de espera.
+
+
+
+La integración definitiva se realizará cuando
+
+esté disponible el servicio del compañero.
 
 ## 7\. Reflexión: ¿qué haría distinto la próxima vez?
 
-Pendiente.
+
+
+La próxima vez revisaría primero todos los
+
+contratos antes de comenzar a programar.
+
+
+
+También verificaría desde el principio las
+
+versiones de Java y Spring Boot para evitar
+
+problemas de configuración.
+
+
+
+Aprendí que la inteligencia artificial es una
+
+herramienta de apoyo, pero es importante revisar
+
+el código que genera y comprobar que cumpla
+
+las reglas solicitadas.
+
+
+
+Las pruebas manuales y automatizadas me ayudaron
+
+a identificar errores y verificar que los
+
+proyectos funcionaran correctamente.
 
