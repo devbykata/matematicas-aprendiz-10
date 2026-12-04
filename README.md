@@ -1,190 +1,1 @@
-\# Matemáticas - Aprendiz 10
-
-
-
-\## Información del aprendiz
-
-
-
-\- \*\*Nombre:\*\* Katalina Ruiz Mayorquin.
-
-\- \*\*Aprendiz:\*\* 10.
-
-\- \*\*Ficha:\*\* 3409871.
-
-\- \*\*Servicio:\*\* 10 - IVA y descuentos.
-
-\- \*\*Simulador:\*\* 11 - Calculadora de combos.
-
-\- \*\*Compañero proveedor:\*\* Sebastián Ramírez Cardozo.
-
-
-
-\## Descripción
-
-
-
-Este repositorio contiene dos proyectos desarrollados con Spring Boot. El primero permite calcular el IVA y los descuentos. El segundo calcula los precios individuales de los productos de una cafetería utilizando un servicio externo de matrices.
-
-
-
-\## Tecnologías utilizadas
-
-
-
-\- Java 17.
-
-\- Spring Boot 3.5.0.
-
-\- Maven.
-
-\- RestClient.
-
-\- BigDecimal.
-
-\- Postman.
-
-\- JUnit 5.
-
-\- MockMvc.
-
-\- Git y GitHub.
-
-
-
-\## Servicio de IVA y descuentos
-
-
-
-Puerto: 8080.
-
-
-
-Endpoints:
-
-
-
-\- POST /api/porcentajes/iva
-
-\- POST /api/porcentajes/descuento
-
-
-
-Para ejecutar el proyecto desde la raíz del repositorio:
-
-
-
-```cmd
-
-cd servicio-10-porcentajes
-
-mvnw.cmd spring-boot:run
-
-```
-
-
-
-Para ejecutar las pruebas:
-
-
-
-```cmd
-
-mvnw.cmd clean test
-
-```
-
-
-
-\## Simulador de combos
-
-
-
-Puerto: 8081.
-
-
-
-Endpoint:
-
-
-
-\- POST /api/simulador/combos
-
-
-
-El simulador consume el servicio de matrices del aprendiz 11. La dirección del proveedor se configura mediante la propiedad proveedor.url.
-
-
-
-Para ejecutar el proyecto desde la raíz del repositorio:
-
-
-
-```cmd
-
-cd simulador-11-combos
-
-mvnw.cmd spring-boot:run
-
-```
-
-
-
-Para utilizar una dirección diferente del proveedor:
-
-
-
-```cmd
-
-mvnw.cmd spring-boot:run "-Dspring-boot.run.arguments=--proveedor.url=http://localhost:8090"
-
-```
-
-
-
-Para ejecutar las pruebas:
-
-
-
-```cmd
-
-mvnw.cmd clean test
-
-```
-
-
-
-\## Resultados de las pruebas automatizadas
-
-
-
-| Proyecto | Pruebas | Fallos | Errores |
-
-|---|---:|---:|---:|
-
-| Servicio de porcentajes | 11 | 0 | 0 |
-
-| Simulador de combos | 8 | 0 | 0 |
-
-| Total | 19 | 0 | 0 |
-
-
-
-También se realizaron pruebas manuales en Postman y se introdujeron errores intencionales para comprobar que las pruebas automatizadas pudieran detectarlos.
-
-
-
-\## Bitácora de inteligencia artificial
-
-
-
-El archivo BITACORA\_IA.md contiene los prompts utilizados, las reglas de los contratos, las correcciones realizadas y los resultados de las pruebas.
-
-
-
-\## Estado de integración
-
-
-
-El simulador fue probado correctamente con un proveedor temporal. La integración con el servicio real del compañero se encuentra pendiente.
-
+\# Matemáticas - Aprendiz 10\## Información del aprendiz\- \*\*Nombre:\*\* Katalina Ruiz Mayorquin.\- \*\*Aprendiz:\*\* 10.\- \*\*Ficha:\*\* 3409871.\- \*\*Servicio:\*\* 10 - IVA y descuentos.\- \*\*Simulador:\*\* 11 - Calculadora de combos.\- \*\*Compañero proveedor:\*\* Sebastián Ramírez Cardozo.\## DescripciónEste repositorio contiene dos proyectos desarrollados con Spring Boot. El primero permite calcular el IVA y los descuentos. El segundo calcula los precios individuales de los productos de una cafetería utilizando un servicio externo de matrices.\## Tecnologías utilizadas\- Java 17.\- Spring Boot 3.5.0.\- Maven.\- RestClient.\- BigDecimal.\- Postman.\- JUnit 5.\- MockMvc.\- Git y GitHub.\## Servicio de IVA y descuentosPuerto: 8080.Endpoints:\- POST /api/porcentajes/iva\- POST /api/porcentajes/descuentoPara ejecutar el proyecto desde la raíz del repositorio:```cmdcd servicio-10-porcentajesmvnw.cmd spring-boot:run```Para ejecutar las pruebas:```cmdmvnw.cmd clean test```\## Simulador de combosPuerto: 8081.Endpoint:\- POST /api/simulador/combosEl simulador consume el servicio de matrices del aprendiz 11. La dirección del proveedor se configura mediante la propiedad proveedor.url.Para ejecutar el proyecto desde la raíz del repositorio:```cmdcd simulador-11-combosmvnw.cmd spring-boot:run```Para utilizar una dirección diferente del proveedor:```cmdmvnw.cmd spring-boot:run "-Dspring-boot.run.arguments=--proveedor.url=http://localhost:8090"```Para ejecutar las pruebas:```cmdmvnw.cmd clean test```\## Resultados de las pruebas automatizadas| Proyecto | Pruebas | Fallos | Errores ||---|---:|---:|---:|| Servicio de porcentajes | 11 | 0 | 0 || Simulador de combos | 8 | 0 | 0 || Total | 19 | 0 | 0 |También se realizaron pruebas manuales en Postman y se introdujeron errores intencionales para comprobar que las pruebas automatizadas pudieran detectarlos.\## Bitácora de inteligencia artificialEl archivo BITACORA\_IA.md contiene los prompts utilizados, las reglas de los contratos, las correcciones realizadas y los resultados de las pruebas.\## Estado de integración\## Integración con el compañero\- \*\*Fecha:\*\* 4 de diciembre de 2026.\- \*\*Compañero:\*\* Sebastián Ramírez Cardozo.\- \*\*Aprendiz:\*\* 11.\- \*\*Servicio consumido:\*\* Servicio de matrices.\- \*\*URL del proveedor:\*\* https://matematicas-aprendiz-11.onrender.com\- \*\*Endpoint consumido:\*\* POST /api/matrices/inversa.\- \*\*Resultado:\*\* Integración exitosa.\- \*\*Código HTTP:\*\* 200 OK.\- \*\*Tiempo de respuesta:\*\* 1601 ms.El simulador se conectó correctamente con el servicio real del compañero mediante su API publicada en Render, sin modificar las clases Java.Los resultados obtenidos fueron:\- Precio producto A: $2500.00.\- Precio producto B: $2000.00.\## Despliegue de mi servicio en RenderEl servicio 10 de IVA y descuentos se encuentra publicado en internet mediante Docker.\*\*URL base:\*\*https://matematicas-aprendiz-10.onrender.com\*\*Endpoints públicos:\*\*\- POST https://matematicas-aprendiz-10.onrender.com/api/porcentajes/iva\- POST https://matematicas-aprendiz-10.onrender.com/api/porcentajes/descuentoAmbos endpoints fueron probados en Postman y respondieron correctamente con HTTP 200 OK.\## Despliegue en RenderFecha: 3 de diciembre de 2026.El servicio 10 de IVA y descuentos fue publicadoen Render utilizando Docker y el plan gratuito.URL pública:https://matematicas-aprendiz-10.onrender.comEndpoints públicos:\- POST /api/porcentajes/iva\- POST /api/porcentajes/descuentoSe realizaron pruebas en Postman y ambasrespondieron HTTP 200 OK con los resultadosesperados.
